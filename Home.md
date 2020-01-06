@@ -3,3 +3,4 @@
 * http://practical-scheme.net/trans/being-popular-j.html
 * https://github.com/yuroyoro/goast-viewer
 * https://blog.flatt.tech/entry/2019/10/28/103000
+* [Hindley-Milner型推論をCで実装した話 - free(malloc(sizeof(MRM)));](https://admarimoin.hatenablog.com/entry/2019/12/30/000337)
