@@ -5,3 +5,4 @@
 * https://blog.flatt.tech/entry/2019/10/28/103000
 * [Hindley-Milner型推論をCで実装した話 - free(malloc(sizeof(MRM)));](https://admarimoin.hatenablog.com/entry/2019/12/30/000337)
 * [pyos/dg： A programming language for the CPython VM.](https://github.com/pyos/dg)
+* [lys-lang/lys: ⚜︎ A language that compiles to WebAssembly](https://github.com/lys-lang/lys)
