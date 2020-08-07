@@ -7,3 +7,4 @@
 * [pyos/dg： A programming language for the CPython VM.](https://github.com/pyos/dg)
 * [lys-lang/lys: ⚜︎ A language that compiles to WebAssembly](https://github.com/lys-lang/lys)
 * [自作言語の構文を考えるのがめんどくさいそこのアナタ、Rustのマクロで楽してもいいわよ？ - KRAZY感情STYLE](https://krazy.tokinia.me/entry/2020/05/12/183000)
+* [今ちょうどプログラミング言語作ってみたかったんだよね〜、と言うときに見る資料 - Read -> Blog](https://codom.hatenablog.com/entry/2017/09/10/220412)
