@@ -10,3 +10,4 @@
 * [今ちょうどプログラミング言語作ってみたかったんだよね〜、と言うときに見る資料 - Read -> Blog](https://codom.hatenablog.com/entry/2017/09/10/220412)
 * [llir/llvm： Library for interacting with LLVM IR in pure Go.](https://github.com/llir/llvm)
 * [Scalaで自作するプログラミング言語処理系 - 無線部開発班](https://pafelog.net/fava.pdf)
+* [Amazon.com： Writing Compilers and Interpreters： A Software Engineering Approach eBook： Mak, Ronald： Kindle Store](https://www.amazon.com/Writing-Compilers-Interpreters-Software-Engineering-ebook/dp/B004S82O40)
