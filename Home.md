@@ -17,3 +17,4 @@
 * [beefytech/Beef： Beef Programming Language](https://github.com/beefytech/Beef)
 * [今ちょうどプログラミング言語作ってみたかったんだよね〜、と言うときに見る資料 - Read -> Blog](https://codom.hatenablog.com/entry/2017/09/10/220412)
 * [ValeLang/Vale： Compiler for the Vale programming language - http：//vale.dev/](https://github.com/ValeLang/Vale)
+* [Build your own WebAssembly Compiler](https://blog.scottlogic.com/2019/05/17/webassembly-compiler.html)
